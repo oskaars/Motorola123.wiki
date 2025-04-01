@@ -1,1 +1,1 @@
-[## Gambit+ website](https://gambit.plus)
+[**Gambit+ website**](https://gambit.plus)
