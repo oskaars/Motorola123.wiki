@@ -1,0 +1,1 @@
+Copyrights 2025 © The **Gambit+** Project
